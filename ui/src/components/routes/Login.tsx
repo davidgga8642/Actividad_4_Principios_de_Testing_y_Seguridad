@@ -66,6 +66,8 @@ const Login = () => {
             placeholder={t('login.email_placeholder')}
             value={username}
             onChange={onChangeUsername}
+            data-testid="email-input"
+            required
           />
           <LoginForm
             name="password"
@@ -73,9 +75,12 @@ const Login = () => {
             placeholder={t('login.password_placeholder')}
             value={password}
             onChange={onChangePassword}
+            data-testid="password-input"
+            required
           />
           <ButtonForm
             type="submit"
+            data-testid="submit-button"
             value={t('login.button_login') != null ? (t('login.button_login') as string) : 'Log In'}
           />
         </LoginPannel>
